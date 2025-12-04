@@ -99,3 +99,66 @@ console.log(`Task 3:`);
       'wore',  'knockoff', 'disappointed', 'waste', 'unraveling', 'poorly', 
       'crack', 'terrible', 'trash'
    ];
+
+   console.log(positive);
+   console.log(negative);
+
+// Task 4:
+console.log(`Task 4:`);
+
+   // Function for counting a value: 
+   function assignValue(assign, posneg) {
+      let value = 0;
+      const words = assign;
+      for (let i = 0; 1 <= words.length; i++) {
+         if (posneg === "plus") {
+            i++;
+         } else if (posneg == "minus") {
+            i++;
+         }
+      }
+   }
+
+   // Display the Results in the Console:
+   const positiveValue = positive.assignValue(positive, "plus");
+   const negativeValue = positive.assignValue(negative, "minus");
+
+   console.log(positiveValue);
+   console.log(negativeValue);
+
+// Task 5: Feedback Analytics
+console.log(`Task 5:`);
+
+   // Computes the number of feedback entries:
+   const feedbackEntries = feedbacks.length();
+
+   // Computes and find the longest number of words in feedback entries:
+   // Computes and find the shortest number of words in feedback entries:
+   // Find the most common positive word used in feedback entries:
+   // Find the most common negative word used in feedback entries:
+   // Computes the average number of words per feedback:
+   // Sorts feedback:
+
+   // Display the Results in the Console:
+   console.log("Total number of feedback entries");
+   console.log(feedbackEntries);
+
+   console.log("Longest Feedback");
+   console.log();
+
+   console.log("Shortest Feedback");
+   console.log();
+
+   console.log("Most common positive word");
+   console.log();
+
+   console.log("Most common negative word");
+   console.log();
+
+   console.log("Average number of words per feedback");
+   console.log();
+
+   console.log("Sorts feedback Alphabetically");
+   console.log();
+
+
